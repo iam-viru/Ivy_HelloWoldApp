@@ -1,17 +1,21 @@
-# Hello 
+# Ivy Hello World Example
 
-Web application created using [Ivy](https://github.com/Ivy-Interactive/Ivy). 
+This repository contains a simple **Hello World** application built with the [Ivy Framework](https://github.com/Ivy-Interactive/Ivy-Framework).
 
-Ivy is a web framework for building interactive web applications using C# and .NET.
+## 📖 Overview
+The purpose of this project is to:
+- Demonstrate a minimal setup of an Ivy application.
+- Verify the development environment for Ivy.
+- Serve as a qualification step for future Ivy example contributions.
 
-## Run
+## 🚀 Getting Started
 
-```
-dotnet watch
-```
+### Prerequisites
+- [.NET 8 SDK](https://dotnet.microsoft.com/en-us/download) (or the version supported by Ivy)
+- Git
+- A GitHub account
 
-## Deploy
-
-```
-ivy deploy
-```
+### Clone the Repository
+```bash
+git clone https://github.com/iamviru/ivy-hello-world.git
+cd ivy-hello-world
