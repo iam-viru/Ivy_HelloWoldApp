@@ -1,4 +1,4 @@
-namespace IvyHelloWorld.Apps;
+namespace Ivy.nodatime.Sample.Apps;
 
 [App(icon:Icons.PartyPopper, title:"Hello")]
 public class HelloApp : ViewBase
